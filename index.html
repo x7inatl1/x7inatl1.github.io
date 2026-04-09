@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>自我介绍 | Personal Profile</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div id="status-banner" class="status-banner" hidden></div>
+    <header class="hero">
+      <nav class="topbar">
+        <div class="brand" data-i18n="siteTitle">自我介绍</div>
+        <div class="lang-switch" aria-label="Language switch">
+          <button class="lang-btn active" data-lang="zh">中文</button>
+          <button class="lang-btn" data-lang="en">English</button>
+          <button class="lang-btn" data-lang="de">Deutsch</button>
+        </div>
+      </nav>
+
+      <section class="hero-card">
+        <div class="photo-wrap">
+          <img id="profile-photo" src="assets/profile-placeholder.svg" alt="Profile Photo">
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow" id="headline"></p>
+          <h1 id="name"></h1>
+          <p class="summary" id="summary"></p>
+          <div class="meta-grid">
+            <div class="meta-item">
+              <span class="meta-label" data-i18n="emailLabel">邮箱</span>
+              <span id="email"></span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label" data-i18n="locationLabel">所在地</span>
+              <span id="location"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main class="content-grid">
+      <section class="panel">
+        <div class="section-title">
+          <span data-i18n="educationTitle">教育经历</span>
+        </div>
+        <div id="education-list" class="timeline"></div>
+      </section>
+
+      <section class="panel">
+        <div class="section-title">
+          <span data-i18n="hobbiesTitle">爱好</span>
+        </div>
+        <div id="hobbies-list" class="pill-grid"></div>
+      </section>
+
+      <section class="panel full-width">
+        <div class="section-title">
+          <span data-i18n="aboutTitle">关于我</span>
+        </div>
+        <div id="about-list" class="about-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="data/content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
